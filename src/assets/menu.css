@@ -1,0 +1,10 @@
+.menu {
+  @apply hover:bg-opacity-15 rounded-4 text-16 flex items-center space-x-16 p-8 hover:bg-white text-white;
+
+  &.active {
+    @apply bg-opacity-15 bg-white;
+  }
+  &.shrink {
+    @apply !px-4;
+  }
+}

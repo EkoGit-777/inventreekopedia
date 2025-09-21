@@ -1,0 +1,24 @@
+table {
+  @apply w-full overflow-auto;
+}
+.table-basic tr th {
+  @apply text-12 md:text-13 lg:text-14 xl:text-15 border-gray border-b px-8 py-16 text-left font-bold;
+}
+.table-basic tr td {
+  @apply text-12 md:text-13 lg:text-14 xl:text-15 border-t border-gray-200 px-8 py-16;
+}
+
+.table-info tr {
+  @apply text-10 md:text-14;
+}
+.table-info tr td {
+  &.separator {
+    @apply w-fit px-8 align-baseline;
+  }
+  &.title {
+    @apply whitespace-nowrap py-4 align-baseline font-bold;
+  }
+  &.information {
+    @apply align-baseline w-full;
+  }
+}
